@@ -40,6 +40,10 @@ Panels, in reading order:
 5. **K-means (K=5)**, **Red / Green / Blue channel isolation**
 6. **Downsampled ×8**, **False Color (Jet colormap)**
 
+![Labeled grid of toolkit outputs](llmcv_grid_labeled.png)
+
+![Overlay grid](overlay_grid_50pct.png)
+
 ### Regenerate the demo
 ```
 cd numpy-computer-vision/scripts
